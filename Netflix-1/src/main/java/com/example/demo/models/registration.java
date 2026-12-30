@@ -19,13 +19,12 @@ private String firstname;
 	@Size(min =4,max = 35)
 private String lastname;
 	@Size(min = 8,max = 35)
-	//@Pattern(regexp = "")
 private String username;
 	@Size(min=6,max = 15)
 private String password;
 private Boolean gender;
 	@Min(10)
-	@Max(12)
+	
 private Long mobilenumber;
 	@Email
 private String email;

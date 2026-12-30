@@ -19,4 +19,6 @@ public interface registration_service {
 	public registration registrationdatabynumber(Long mobilenumber);
 	public registration registrationdatabyemail(String email);
 	public List<registration> getalldetails();
+	public String updateregistrationbyid(Integer id, registration r);
+	
 }
